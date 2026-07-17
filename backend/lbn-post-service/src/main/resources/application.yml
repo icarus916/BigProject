@@ -1,0 +1,38 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: lbn-post-service
+  config:
+    import:
+      - optional:nacos:lbn-post-service.yml
+  cloud:
+    nacos:
+      server-addr: "${LBN_NACOS_ADDR:127.0.0.1:8848}"
+      discovery:
+        server-addr: "${LBN_NACOS_ADDR:127.0.0.1:8848}"
+      config:
+        server-addr: "${LBN_NACOS_ADDR:127.0.0.1:8848}"
+        file-extension: yml
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: "${LBN_DB_URL:jdbc:mysql://127.0.0.1:3306/little_blue_note?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true}"
+    username: ${LBN_DB_USER:root}
+    password: ${LBN_DB_PASSWORD:}
+  data:
+    redis:
+      host: ${LBN_REDIS_HOST:127.0.0.1}
+      port: ${LBN_REDIS_PORT:6379}
+  rabbitmq:
+    host: ${LBN_RABBIT_HOST:127.0.0.1}
+    port: ${LBN_RABBIT_PORT:5672}
+    username: ${LBN_RABBIT_USER:guest}
+    password: ${LBN_RABBIT_PASSWORD:guest}
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto

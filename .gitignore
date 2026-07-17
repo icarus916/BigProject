@@ -1,0 +1,54 @@
+# Dependencies & build
+node_modules/
+**/target/
+**/.m2/
+dist/
+coverage/
+.nyc_output/
+*.class
+
+# Runtime & logs
+logs/
+run/
+*.log
+derby.log
+
+# Nacos server binaries (downloaded by scripts/setup_env.sh)
+infra/nacos/target/
+infra/nacos.tar.gz
+infra/nacos/data/
+infra/nacos/logs/
+
+# OS & editor
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.agents/
+*.iml
+*.swp
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Python caches & local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Temp and extracted archives
+work/
+demo/
+*.tmp
+*.bak
+backend/META-INF/

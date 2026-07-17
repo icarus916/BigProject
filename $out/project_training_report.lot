@@ -1,0 +1,51 @@
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {1.1}{\ignorespaces 项目范围界定}}{2}{table.caption.6}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces 主要工程资产统计}}{2}{table.caption.7}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {2.1}{\ignorespaces 系统角色与目标}}{3}{table.caption.8}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces 非功能需求与实现策略}}{4}{table.2.2}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {3.1}{\ignorespaces Gateway 路由规则}}{7}{table.caption.11}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces 同步与异步协作方式}}{8}{table.caption.12}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces 主要技术选型}}{9}{table.3.3}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {4.1}{\ignorespaces 前端页面路由}}{11}{table.caption.15}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {5.1}{\ignorespaces 内容接口与用途}}{14}{table.caption.17}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {6.1}{\ignorespaces 推荐离线评估结果}}{18}{table.caption.20}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {7.1}{\ignorespaces 好友接口}}{21}{table.caption.22}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces STOMP 用户目的地}}{21}{table.caption.23}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces 聊天安全风险与控制}}{23}{table.7.3}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {8.1}{\ignorespaces 数据库表及关键约束}}{24}{table.8.1}%
+\contentsline {table}{\numberline {8.2}{\ignorespaces Redis 主要数据结构}}{25}{table.caption.25}%
+\contentsline {table}{\numberline {8.3}{\ignorespaces RabbitMQ 事件类型}}{26}{table.caption.26}%
+\contentsline {table}{\numberline {8.4}{\ignorespaces 默认端口与服务}}{26}{table.caption.27}%
+\contentsline {table}{\numberline {8.5}{\ignorespaces 主要环境变量}}{26}{table.8.5}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {9.1}{\ignorespaces Surefire 自动化测试结果}}{29}{table.9.1}%
+\contentsline {table}{\numberline {9.2}{\ignorespaces 端到端验收脚本}}{30}{table.9.2}%
+\contentsline {table}{\numberline {9.3}{\ignorespaces 典型业务测试用例}}{31}{table.9.3}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {10.1}{\ignorespaces 团队成员分工}}{32}{table.10.1}%
+\contentsline {table}{\numberline {10.2}{\ignorespaces 项目里程碑}}{33}{table.caption.30}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {11.1}{\ignorespaces 项目目标达成情况}}{34}{table.caption.31}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {A.1}{\ignorespaces 认证与用户接口}}{38}{table.A.1}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces 帖子与推荐接口}}{38}{table.A.2}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces 好友与聊天接口}}{39}{table.A.3}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces 管理员聊天治理接口}}{40}{table.A.4}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {B.1}{\ignorespaces 好友事件语义}}{41}{table.B.1}%
+\contentsline {table}{\numberline {B.2}{\ignorespaces 事件路由字典}}{42}{table.B.2}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {C.1}{\ignorespaces start\_all.ps1 参数}}{44}{table.caption.35}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {D.1}{\ignorespaces 运行环境检查表}}{45}{table.D.1}%
+\contentsline {table}{\numberline {D.2}{\ignorespaces 功能验收检查表}}{45}{table.D.2}%
+\contentsline {table}{\numberline {D.3}{\ignorespaces 缺陷记录表}}{46}{table.D.3}%
+\addvspace {10.0pt}
+\contentsline {table}{\numberline {E.1}{\ignorespaces 项目术语表}}{47}{table.E.1}%

@@ -1,0 +1,154 @@
+\contentsline {chapter}{摘要}{I}{chapter*.1}%
+\contentsline {chapter}{Abstract}{II}{chapter*.2}%
+\contentsline {chapter}{插图目录}{IV}{chapter*.4}%
+\contentsline {chapter}{表格目录}{V}{chapter*.5}%
+\contentsline {chapter}{\numberline {第一章\hspace {.3em}}项目概述}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}项目背景}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}建设目标}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}项目范围}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4}整合成果概览}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}项目价值}{2}{section.1.5}%
+\contentsline {chapter}{\numberline {第二章\hspace {.3em}}需求分析}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}角色分析}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}功能需求}{3}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}用户与身份}{3}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}内容与互动}{3}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}好友与实时通讯}{3}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}管理员治理}{4}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}用例关系}{4}{section.2.3}%
+\contentsline {section}{\numberline {2.4}非功能需求}{4}{section.2.4}%
+\contentsline {section}{\numberline {2.5}约束与假设}{5}{section.2.5}%
+\contentsline {section}{\numberline {2.6}验收标准}{5}{section.2.6}%
+\contentsline {chapter}{\numberline {第三章\hspace {.3em}}总体架构设计}{6}{chapter.3}%
+\contentsline {section}{\numberline {3.1}设计原则}{6}{section.3.1}%
+\contentsline {section}{\numberline {3.2}逻辑分层}{6}{section.3.2}%
+\contentsline {section}{\numberline {3.3}接入层设计}{6}{section.3.3}%
+\contentsline {section}{\numberline {3.4}业务服务拆分}{7}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}User Service}{7}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Post Service}{7}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Recommend Service}{7}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Chat Service}{7}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Layer Sync Service}{7}{subsection.3.4.5}%
+\contentsline {section}{\numberline {3.5}同步调用与异步事件}{8}{section.3.5}%
+\contentsline {section}{\numberline {3.6}服务注册与配置}{8}{section.3.6}%
+\contentsline {section}{\numberline {3.7}部署视图}{8}{section.3.7}%
+\contentsline {section}{\numberline {3.8}技术选型说明}{8}{section.3.8}%
+\contentsline {section}{\numberline {3.9}架构权衡}{9}{section.3.9}%
+\contentsline {chapter}{\numberline {第四章\hspace {.3em}}Vue 前端与交互设计}{10}{chapter.4}%
+\contentsline {section}{\numberline {4.1}前端工程结构}{10}{section.4.1}%
+\contentsline {section}{\numberline {4.2}路由与访问控制}{10}{section.4.2}%
+\contentsline {section}{\numberline {4.3}HTTP 请求封装}{11}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Pinia 状态管理}{11}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}认证状态}{11}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}好友状态}{11}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}聊天状态}{11}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}页面交互设计}{12}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Discover 与搜索}{12}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}好友与消息}{12}{subsection.4.5.2}%
+\contentsline {section}{\numberline {4.6}响应式与可用性考虑}{12}{section.4.6}%
+\contentsline {section}{\numberline {4.7}前端设计小结}{12}{section.4.7}%
+\contentsline {chapter}{\numberline {第五章\hspace {.3em}}用户、内容与个性化管理}{13}{chapter.5}%
+\contentsline {section}{\numberline {5.1}用户模块设计}{13}{section.5.1}%
+\contentsline {section}{\numberline {5.2}头像与个人资料}{13}{section.5.2}%
+\contentsline {section}{\numberline {5.3}关注模型}{13}{section.5.3}%
+\contentsline {section}{\numberline {5.4}内容模型}{13}{section.5.4}%
+\contentsline {section}{\numberline {5.5}个性化数据闭环}{14}{section.5.5}%
+\contentsline {section}{\numberline {5.6}管理员数据聚合}{14}{section.5.6}%
+\contentsline {section}{\numberline {5.7}模块小结}{14}{section.5.7}%
+\contentsline {chapter}{\numberline {第六章\hspace {.3em}}多层超图推荐系统设计与评估}{15}{chapter.6}%
+\contentsline {section}{\numberline {6.1}设计动机}{15}{section.6.1}%
+\contentsline {section}{\numberline {6.2}数据准备流程}{15}{section.6.2}%
+\contentsline {section}{\numberline {6.3}基础多层信号}{16}{section.6.3}%
+\contentsline {section}{\numberline {6.4}在线动态覆盖层}{16}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}语义覆盖}{16}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}行为覆盖}{16}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}关注与领域覆盖}{16}{subsection.6.4.3}%
+\contentsline {section}{\numberline {6.5}帖子排序}{17}{section.6.5}%
+\contentsline {section}{\numberline {6.6}搜索与人员推荐}{17}{section.6.6}%
+\contentsline {section}{\numberline {6.7}跨层事件更新}{17}{section.6.7}%
+\contentsline {section}{\numberline {6.8}缓存与故障策略}{18}{section.6.8}%
+\contentsline {section}{\numberline {6.9}离线评估方法}{18}{section.6.9}%
+\contentsline {section}{\numberline {6.10}评估结果}{18}{section.6.10}%
+\contentsline {section}{\numberline {6.11}结果分析与局限}{18}{section.6.11}%
+\contentsline {section}{\numberline {6.12}推荐模块小结}{19}{section.6.12}%
+\contentsline {chapter}{\numberline {第七章\hspace {.3em}}社交关系与实时通讯设计}{20}{chapter.7}%
+\contentsline {section}{\numberline {7.1}关注与好友的边界}{20}{section.7.1}%
+\contentsline {section}{\numberline {7.2}规范化好友关系}{20}{section.7.2}%
+\contentsline {section}{\numberline {7.3}好友状态机}{20}{section.7.3}%
+\contentsline {section}{\numberline {7.4}好友接口设计}{20}{section.7.4}%
+\contentsline {section}{\numberline {7.5}会话与消息模型}{21}{section.7.5}%
+\contentsline {section}{\numberline {7.6}实时通信协议}{21}{section.7.6}%
+\contentsline {section}{\numberline {7.7}可靠消息投递}{21}{section.7.7}%
+\contentsline {section}{\numberline {7.8}已读、撤回与举报}{22}{section.7.8}%
+\contentsline {section}{\numberline {7.9}在线状态与输入状态}{22}{section.7.9}%
+\contentsline {section}{\numberline {7.10}离线恢复}{22}{section.7.10}%
+\contentsline {section}{\numberline {7.11}限流与治理}{23}{section.7.11}%
+\contentsline {section}{\numberline {7.12}聊天模块安全分析}{23}{section.7.12}%
+\contentsline {section}{\numberline {7.13}社交与通讯模块小结}{23}{section.7.13}%
+\contentsline {chapter}{\numberline {第八章\hspace {.3em}}数据库、中间件与部署实现}{24}{chapter.8}%
+\contentsline {section}{\numberline {8.1}MySQL 逻辑模型}{24}{section.8.1}%
+\contentsline {section}{\numberline {8.2}一致性约束}{24}{section.8.2}%
+\contentsline {section}{\numberline {8.3}全量初始化与 Flyway}{25}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Redis 数据设计}{25}{section.8.4}%
+\contentsline {section}{\numberline {8.5}RabbitMQ 拓扑}{25}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Docker Compose 基础设施}{26}{section.8.6}%
+\contentsline {section}{\numberline {8.7}环境变量}{26}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Windows 一键启动流程}{27}{section.8.8}%
+\contentsline {section}{\numberline {8.9}停止、状态与日志}{27}{section.8.9}%
+\contentsline {section}{\numberline {8.10}持续集成}{28}{section.8.10}%
+\contentsline {section}{\numberline {8.11}部署章节小结}{28}{section.8.11}%
+\contentsline {chapter}{\numberline {第九章\hspace {.3em}}系统测试与结果分析}{29}{chapter.9}%
+\contentsline {section}{\numberline {9.1}测试目标与分层}{29}{section.9.1}%
+\contentsline {section}{\numberline {9.2}后端自动化测试}{29}{section.9.2}%
+\contentsline {section}{\numberline {9.3}推荐离线评估}{30}{section.9.3}%
+\contentsline {section}{\numberline {9.4}端到端验收脚本}{30}{section.9.4}%
+\contentsline {section}{\numberline {9.5}典型测试用例}{30}{section.9.5}%
+\contentsline {section}{\numberline {9.6}性能与可靠性分析}{31}{section.9.6}%
+\contentsline {section}{\numberline {9.7}测试结论}{31}{section.9.7}%
+\contentsline {chapter}{\numberline {第十章\hspace {.3em}}团队分工与项目管理}{32}{chapter.10}%
+\contentsline {section}{\numberline {10.1}成员分工}{32}{section.10.1}%
+\contentsline {section}{\numberline {10.2}协作方式}{32}{section.10.2}%
+\contentsline {section}{\numberline {10.3}里程碑划分}{33}{section.10.3}%
+\contentsline {section}{\numberline {10.4}整合问题与解决方案}{33}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}身份头可信边界}{33}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}旧数据库主键问题}{33}{subsection.10.4.2}%
+\contentsline {subsection}{\numberline {10.4.3}实时事件与离线状态}{33}{subsection.10.4.3}%
+\contentsline {subsection}{\numberline {10.4.4}重复消息与水平扩展}{33}{subsection.10.4.4}%
+\contentsline {subsection}{\numberline {10.4.5}新用户推荐}{33}{subsection.10.4.5}%
+\contentsline {section}{\numberline {10.5}团队协作总结}{33}{section.10.5}%
+\contentsline {chapter}{\numberline {第十一章\hspace {.3em}}总结与展望}{34}{chapter.11}%
+\contentsline {section}{\numberline {11.1}项目成果总结}{34}{section.11.1}%
+\contentsline {section}{\numberline {11.2}达成度分析}{34}{section.11.2}%
+\contentsline {section}{\numberline {11.3}存在不足}{34}{section.11.3}%
+\contentsline {section}{\numberline {11.4}后续改进方向}{35}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}云原生与可观测性}{35}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}数据与推荐实验}{35}{subsection.11.4.2}%
+\contentsline {subsection}{\numberline {11.4.3}消息能力扩展}{35}{subsection.11.4.3}%
+\contentsline {subsection}{\numberline {11.4.4}安全加固}{35}{subsection.11.4.4}%
+\contentsline {section}{\numberline {11.5}实训体会}{35}{section.11.5}%
+\contentsline {chapter}{参考文献}{36}{chapter*.32}%
+\contentsline {chapter}{\numberline {附录 A\hspace {.3em}}REST 与 WebSocket 接口清单}{38}{appendix.A}%
+\contentsline {section}{\numberline {A.1}认证与用户接口}{38}{section.A.1}%
+\contentsline {section}{\numberline {A.2}帖子与推荐接口}{38}{section.A.2}%
+\contentsline {section}{\numberline {A.3}好友与聊天接口}{39}{section.A.3}%
+\contentsline {section}{\numberline {A.4}聊天治理接口}{40}{section.A.4}%
+\contentsline {section}{\numberline {A.5}WebSocket 协议摘要}{40}{section.A.5}%
+\contentsline {chapter}{\numberline {附录 B\hspace {.3em}}数据库关系与事件字典}{41}{appendix.B}%
+\contentsline {section}{\numberline {B.1}核心实体关系}{41}{section.B.1}%
+\contentsline {section}{\numberline {B.2}好友事件字典}{41}{section.B.2}%
+\contentsline {section}{\numberline {B.3}RabbitMQ 路由字典}{42}{section.B.3}%
+\contentsline {chapter}{\numberline {附录 C\hspace {.3em}}构建、运行与验收命令}{43}{appendix.C}%
+\contentsline {section}{\numberline {C.1}首次启动}{43}{section.C.1}%
+\contentsline {section}{\numberline {C.2}状态与停止}{43}{section.C.2}%
+\contentsline {section}{\numberline {C.3}手动构建}{43}{section.C.3}%
+\contentsline {section}{\numberline {C.4}评估与验收}{44}{section.C.4}%
+\contentsline {section}{\numberline {C.5}可选启动参数}{44}{section.C.5}%
+\contentsline {chapter}{\numberline {附录 D\hspace {.3em}}验收检查表与实验记录模板}{45}{appendix.D}%
+\contentsline {section}{\numberline {D.1}运行环境检查}{45}{section.D.1}%
+\contentsline {section}{\numberline {D.2}功能验收检查}{45}{section.D.2}%
+\contentsline {section}{\numberline {D.3}缺陷记录模板}{46}{section.D.3}%
+\contentsline {chapter}{\numberline {附录 E\hspace {.3em}}项目目录与术语表}{47}{appendix.E}%
+\contentsline {section}{\numberline {E.1}核心目录}{47}{section.E.1}%
+\contentsline {section}{\numberline {E.2}术语表}{47}{section.E.2}%
+\contentsline {section}{\numberline {E.3}本次报告数据来源说明}{48}{section.E.3}%
+\contentsline {section}{\numberline {E.4}报告编译说明}{48}{section.E.4}%
